@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keyword Intelligence Search</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-glow"></div>
+    
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fa-solid fa-layer-group"></i> KeywordIntel
+            </div>
+            <h1>Deep Web Intelligence</h1>
+            <p class="subtitle">Enter a keyword to extract comprehensive details from the open web.</p>
+        </header>
+
+        <main>
+            <div class="search-container">
+                <div class="input-wrapper">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <input type="text" id="keywordInput" placeholder="Enter target keyword (e.g., 'OpenAI', 'SpaceX')..." autocomplete="off">
+                    <button id="searchBtn">
+                        <span>Analyze</span>
+                        <div class="loader hidden"></div>
+                    </button>
+                </div>
+            </div>
+
+            <div id="statusMessage" class="status-message hidden">
+                <i class="fa-solid fa-circle-notch fa-spin"></i>
+                <span>Scanning global networks for data...</span>
+            </div>
+
+            <div id="resultsContainer" class="results-grid">
+                <!-- Results effectively injected here -->
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 Keyword Intelligence Systems. Data provided for research purposes.</p>
+            <button id="themeToggle" class="theme-toggle" title="Toggle Theme">
+                <i class="fa-solid fa-sun-bright"></i>
+            </button>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
